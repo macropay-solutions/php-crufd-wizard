@@ -7,6 +7,9 @@ on:
     branches: [ "production" ]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   php-crufd-wizard-tests:
     runs-on: ubuntu-latest
